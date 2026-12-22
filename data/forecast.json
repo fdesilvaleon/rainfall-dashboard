@@ -9,7 +9,7 @@
   "periods lists the forecast periods counted for each day, as NWS gave them (converted from mm to inches)."
  ],
  "time_zone": "America/Los_Angeles",
- "fetched_at": "2026-12-22T11:16:41-08:00",
+ "fetched_at": "2026-12-22T15:51:26-08:00",
  "gauges": {
   "6121": {
    "name": "Mountain View",
@@ -18,21 +18,21 @@
     "x": 94,
     "y": 86
    },
-   "nws_updated": "2026-12-22T18:26:30+00:00",
-   "fetched_at": "2026-12-22T11:16:41-08:00",
+   "nws_updated": "2026-12-22T22:26:22+00:00",
+   "fetched_at": "2026-12-22T15:51:26-08:00",
    "days": [
     {
      "date": "2026-12-22",
      "rain_in": 0.0,
      "complete": false,
-     "hours_covered": 20.0,
+     "hours_covered": 16.0,
      "chance_max_pct": 0,
      "periods": [
       {
-       "start": "2026-12-22T04:00-08:00",
-       "hours": 6.0,
+       "start": "2026-12-22T08:00-08:00",
+       "hours": 2.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 37.2
+       "apparent_temp_f": 39.5
       },
       {
        "start": "2026-12-22T10:00-08:00",
@@ -83,7 +83,7 @@
     },
     {
      "date": "2026-12-24",
-     "rain_in": 0.09,
+     "rain_in": 0.15,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 95,
@@ -109,14 +109,14 @@
       {
        "start": "2026-12-24T16:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.09,
+       "rain_in": 0.15,
        "apparent_temp_f": 54.0
       }
      ]
     },
     {
      "date": "2026-12-25",
-     "rain_in": 0.54,
+     "rain_in": 0.56,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 95,
@@ -124,26 +124,26 @@
       {
        "start": "2026-12-24T22:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.3,
+       "rain_in": 0.32,
        "apparent_temp_f": 45.3
       },
       {
        "start": "2026-12-25T04:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.19,
-       "apparent_temp_f": 47.0
+       "rain_in": 0.17,
+       "apparent_temp_f": 46.7
       },
       {
        "start": "2026-12-25T10:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.03,
+       "rain_in": 0.05,
        "apparent_temp_f": 57.8
       },
       {
        "start": "2026-12-25T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.02,
-       "apparent_temp_f": 52.0
+       "apparent_temp_f": 52.5
       }
      ]
     },
@@ -158,25 +158,25 @@
        "start": "2026-12-25T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.03,
-       "apparent_temp_f": 41.5
+       "apparent_temp_f": 42.0
       },
       {
        "start": "2026-12-26T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.06,
-       "apparent_temp_f": 44.7
+       "apparent_temp_f": 45.0
       },
       {
        "start": "2026-12-26T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.28,
-       "apparent_temp_f": 57.8
+       "apparent_temp_f": 57.5
       },
       {
        "start": "2026-12-26T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.13,
-       "apparent_temp_f": 52.0
+       "apparent_temp_f": 51.7
       }
      ]
     },
@@ -191,25 +191,25 @@
        "start": "2026-12-26T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.01,
-       "apparent_temp_f": 43.7
+       "apparent_temp_f": 43.8
       },
       {
        "start": "2026-12-27T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 43.3
+       "apparent_temp_f": 42.7
       },
       {
        "start": "2026-12-27T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 56.0
+       "apparent_temp_f": 55.7
       },
       {
        "start": "2026-12-27T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 50.0
+       "apparent_temp_f": 49.7
       }
      ]
     },
@@ -224,25 +224,25 @@
        "start": "2026-12-27T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 40.5
+       "apparent_temp_f": 39.7
       },
       {
        "start": "2026-12-28T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 39.5
+       "apparent_temp_f": 38.5
       },
       {
        "start": "2026-12-28T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.04,
-       "apparent_temp_f": 56.8
+       "apparent_temp_f": 57.0
       },
       {
        "start": "2026-12-28T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.12,
-       "apparent_temp_f": 51.7
+       "apparent_temp_f": 51.8
       }
      ]
     }
@@ -255,27 +255,27 @@
     "x": 91,
     "y": 83
    },
-   "nws_updated": "2026-12-22T18:26:30+00:00",
-   "fetched_at": "2026-12-22T11:16:41-08:00",
+   "nws_updated": "2026-12-22T22:26:22+00:00",
+   "fetched_at": "2026-12-22T15:51:26-08:00",
    "days": [
     {
      "date": "2026-12-22",
      "rain_in": 0.0,
      "complete": false,
-     "hours_covered": 20.0,
+     "hours_covered": 16.0,
      "chance_max_pct": 0,
      "periods": [
       {
-       "start": "2026-12-22T04:00-08:00",
-       "hours": 6.0,
+       "start": "2026-12-22T08:00-08:00",
+       "hours": 2.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 38.0
+       "apparent_temp_f": 39.0
       },
       {
        "start": "2026-12-22T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 43.3
+       "apparent_temp_f": 43.0
       },
       {
        "start": "2026-12-22T16:00-08:00",
@@ -320,7 +320,7 @@
     },
     {
      "date": "2026-12-24",
-     "rain_in": 0.15,
+     "rain_in": 0.23,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 97,
@@ -340,20 +340,20 @@
       {
        "start": "2026-12-24T10:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.01,
-       "apparent_temp_f": 49.5
+       "rain_in": 0.0,
+       "apparent_temp_f": 49.3
       },
       {
        "start": "2026-12-24T16:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.14,
+       "rain_in": 0.23,
        "apparent_temp_f": 47.7
       }
      ]
     },
     {
      "date": "2026-12-25",
-     "rain_in": 0.71,
+     "rain_in": 0.72,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 97,
@@ -361,26 +361,26 @@
       {
        "start": "2026-12-24T22:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.41,
-       "apparent_temp_f": 52.8
+       "rain_in": 0.43,
+       "apparent_temp_f": 52.7
       },
       {
        "start": "2026-12-25T04:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.24,
+       "rain_in": 0.21,
        "apparent_temp_f": 51.8
       },
       {
        "start": "2026-12-25T10:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.04,
-       "apparent_temp_f": 52.7
+       "rain_in": 0.06,
+       "apparent_temp_f": 52.5
       },
       {
        "start": "2026-12-25T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.02,
-       "apparent_temp_f": 48.7
+       "apparent_temp_f": 48.5
       }
      ]
     },
@@ -395,25 +395,25 @@
        "start": "2026-12-25T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.03,
-       "apparent_temp_f": 44.0
+       "apparent_temp_f": 45.0
       },
       {
        "start": "2026-12-26T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.09,
-       "apparent_temp_f": 51.3
+       "apparent_temp_f": 52.5
       },
       {
        "start": "2026-12-26T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.34,
-       "apparent_temp_f": 53.8
+       "apparent_temp_f": 52.5
       },
       {
        "start": "2026-12-26T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.15,
-       "apparent_temp_f": 46.8
+       "apparent_temp_f": 45.7
       }
      ]
     },
@@ -428,13 +428,13 @@
        "start": "2026-12-26T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.02,
-       "apparent_temp_f": 45.8
+       "apparent_temp_f": 46.3
       },
       {
        "start": "2026-12-27T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 45.3
+       "apparent_temp_f": 45.0
       },
       {
        "start": "2026-12-27T10:00-08:00",
@@ -446,7 +446,7 @@
        "start": "2026-12-27T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 46.0
+       "apparent_temp_f": 45.2
       }
      ]
     },
@@ -461,25 +461,25 @@
        "start": "2026-12-27T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 40.7
+       "apparent_temp_f": 40.2
       },
       {
        "start": "2026-12-28T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 42.2
+       "apparent_temp_f": 41.3
       },
       {
        "start": "2026-12-28T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.07,
-       "apparent_temp_f": 51.8
+       "apparent_temp_f": 52.3
       },
       {
        "start": "2026-12-28T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.19,
-       "apparent_temp_f": 46.8
+       "apparent_temp_f": 47.3
       }
      ]
     }
@@ -492,27 +492,27 @@
     "x": 92,
     "y": 81
    },
-   "nws_updated": "2026-12-22T18:26:30+00:00",
-   "fetched_at": "2026-12-22T11:16:41-08:00",
+   "nws_updated": "2026-12-22T22:26:22+00:00",
+   "fetched_at": "2026-12-22T15:51:26-08:00",
    "days": [
     {
      "date": "2026-12-22",
      "rain_in": 0.0,
      "complete": false,
-     "hours_covered": 20.0,
+     "hours_covered": 16.0,
      "chance_max_pct": 0,
      "periods": [
       {
-       "start": "2026-12-22T04:00-08:00",
-       "hours": 6.0,
+       "start": "2026-12-22T08:00-08:00",
+       "hours": 2.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 37.5
+       "apparent_temp_f": 39.5
       },
       {
        "start": "2026-12-22T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 47.2
+       "apparent_temp_f": 47.7
       },
       {
        "start": "2026-12-22T16:00-08:00",
@@ -557,7 +557,7 @@
     },
     {
      "date": "2026-12-24",
-     "rain_in": 0.15,
+     "rain_in": 0.23,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 97,
@@ -583,14 +583,14 @@
       {
        "start": "2026-12-24T16:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.14,
+       "rain_in": 0.22,
        "apparent_temp_f": 48.7
       }
      ]
     },
     {
      "date": "2026-12-25",
-     "rain_in": 0.73,
+     "rain_in": 0.74,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 97,
@@ -598,26 +598,26 @@
       {
        "start": "2026-12-24T22:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.4,
-       "apparent_temp_f": 48.5
+       "rain_in": 0.44,
+       "apparent_temp_f": 47.7
       },
       {
        "start": "2026-12-25T04:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.27,
+       "rain_in": 0.22,
        "apparent_temp_f": 48.2
       },
       {
        "start": "2026-12-25T10:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.04,
-       "apparent_temp_f": 55.7
+       "rain_in": 0.06,
+       "apparent_temp_f": 55.5
       },
       {
        "start": "2026-12-25T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.02,
-       "apparent_temp_f": 50.2
+       "apparent_temp_f": 50.0
       }
      ]
     },
@@ -638,13 +638,13 @@
        "start": "2026-12-26T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.09,
-       "apparent_temp_f": 48.7
+       "apparent_temp_f": 47.7
       },
       {
        "start": "2026-12-26T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.33,
-       "apparent_temp_f": 55.7
+       "apparent_temp_f": 55.2
       },
       {
        "start": "2026-12-26T16:00-08:00",
@@ -665,25 +665,25 @@
        "start": "2026-12-26T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.02,
-       "apparent_temp_f": 45.5
+       "apparent_temp_f": 45.3
       },
       {
        "start": "2026-12-27T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 45.2
+       "apparent_temp_f": 44.8
       },
       {
        "start": "2026-12-27T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 54.5
+       "apparent_temp_f": 54.2
       },
       {
        "start": "2026-12-27T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 47.5
+       "apparent_temp_f": 46.8
       }
      ]
     },
@@ -698,25 +698,25 @@
        "start": "2026-12-27T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 42.0
+       "apparent_temp_f": 41.3
       },
       {
        "start": "2026-12-28T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 42.5
+       "apparent_temp_f": 42.2
       },
       {
        "start": "2026-12-28T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.07,
-       "apparent_temp_f": 55.8
+       "apparent_temp_f": 56.3
       },
       {
        "start": "2026-12-28T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.19,
-       "apparent_temp_f": 47.8
+       "apparent_temp_f": 49.0
       }
      ]
     }
@@ -729,27 +729,27 @@
     "x": 93,
     "y": 84
    },
-   "nws_updated": "2026-12-22T18:26:30+00:00",
-   "fetched_at": "2026-12-22T11:16:41-08:00",
+   "nws_updated": "2026-12-22T22:26:22+00:00",
+   "fetched_at": "2026-12-22T15:51:26-08:00",
    "days": [
     {
      "date": "2026-12-22",
      "rain_in": 0.0,
      "complete": false,
-     "hours_covered": 20.0,
+     "hours_covered": 16.0,
      "chance_max_pct": 0,
      "periods": [
       {
-       "start": "2026-12-22T04:00-08:00",
-       "hours": 6.0,
+       "start": "2026-12-22T08:00-08:00",
+       "hours": 2.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 37.3
+       "apparent_temp_f": 39.5
       },
       {
        "start": "2026-12-22T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 52.3
+       "apparent_temp_f": 52.7
       },
       {
        "start": "2026-12-22T16:00-08:00",
@@ -794,7 +794,7 @@
     },
     {
      "date": "2026-12-24",
-     "rain_in": 0.11,
+     "rain_in": 0.18,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 96,
@@ -820,14 +820,14 @@
       {
        "start": "2026-12-24T16:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.11,
+       "rain_in": 0.18,
        "apparent_temp_f": 54.2
       }
      ]
     },
     {
      "date": "2026-12-25",
-     "rain_in": 0.59,
+     "rain_in": 0.62,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 96,
@@ -835,19 +835,19 @@
       {
        "start": "2026-12-24T22:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.34,
+       "rain_in": 0.37,
        "apparent_temp_f": 47.2
       },
       {
        "start": "2026-12-25T04:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.2,
+       "rain_in": 0.18,
        "apparent_temp_f": 47.3
       },
       {
        "start": "2026-12-25T10:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.03,
+       "rain_in": 0.05,
        "apparent_temp_f": 58.5
       },
       {
@@ -869,7 +869,7 @@
        "start": "2026-12-25T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.03,
-       "apparent_temp_f": 42.7
+       "apparent_temp_f": 43.0
       },
       {
        "start": "2026-12-26T04:00-08:00",
@@ -881,13 +881,13 @@
        "start": "2026-12-26T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.3,
-       "apparent_temp_f": 58.7
+       "apparent_temp_f": 58.2
       },
       {
        "start": "2026-12-26T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.13,
-       "apparent_temp_f": 52.3
+       "apparent_temp_f": 52.0
       }
      ]
     },
@@ -902,25 +902,25 @@
        "start": "2026-12-26T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.02,
-       "apparent_temp_f": 44.7
+       "apparent_temp_f": 44.8
       },
       {
        "start": "2026-12-27T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 43.5
+       "apparent_temp_f": 43.3
       },
       {
        "start": "2026-12-27T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 56.7
+       "apparent_temp_f": 56.5
       },
       {
        "start": "2026-12-27T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 50.3
+       "apparent_temp_f": 49.5
       }
      ]
     },
@@ -935,25 +935,25 @@
        "start": "2026-12-27T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 42.2
+       "apparent_temp_f": 41.0
       },
       {
        "start": "2026-12-28T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 40.5
+       "apparent_temp_f": 40.0
       },
       {
        "start": "2026-12-28T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.05,
-       "apparent_temp_f": 57.8
+       "apparent_temp_f": 58.5
       },
       {
        "start": "2026-12-28T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.14,
-       "apparent_temp_f": 52.2
+       "apparent_temp_f": 52.5
       }
      ]
     }
@@ -966,21 +966,21 @@
     "x": 93,
     "y": 89
    },
-   "nws_updated": "2026-12-22T18:26:30+00:00",
-   "fetched_at": "2026-12-22T11:16:41-08:00",
+   "nws_updated": "2026-12-22T22:26:22+00:00",
+   "fetched_at": "2026-12-22T15:51:26-08:00",
    "days": [
     {
      "date": "2026-12-22",
      "rain_in": 0.0,
      "complete": false,
-     "hours_covered": 20.0,
+     "hours_covered": 16.0,
      "chance_max_pct": 0,
      "periods": [
       {
-       "start": "2026-12-22T04:00-08:00",
-       "hours": 6.0,
+       "start": "2026-12-22T08:00-08:00",
+       "hours": 2.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 38.3
+       "apparent_temp_f": 41.0
       },
       {
        "start": "2026-12-22T10:00-08:00",
@@ -1031,7 +1031,7 @@
     },
     {
      "date": "2026-12-24",
-     "rain_in": 0.09,
+     "rain_in": 0.16,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 96,
@@ -1046,7 +1046,7 @@
        "start": "2026-12-24T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 39.8
+       "apparent_temp_f": 40.0
       },
       {
        "start": "2026-12-24T10:00-08:00",
@@ -1057,14 +1057,14 @@
       {
        "start": "2026-12-24T16:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.09,
+       "rain_in": 0.16,
        "apparent_temp_f": 54.3
       }
      ]
     },
     {
      "date": "2026-12-25",
-     "rain_in": 0.56,
+     "rain_in": 0.57,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 96,
@@ -1072,26 +1072,26 @@
       {
        "start": "2026-12-24T22:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.32,
+       "rain_in": 0.33,
        "apparent_temp_f": 47.2
       },
       {
        "start": "2026-12-25T04:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.19,
+       "rain_in": 0.18,
        "apparent_temp_f": 47.2
       },
       {
        "start": "2026-12-25T10:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.03,
+       "rain_in": 0.04,
        "apparent_temp_f": 57.5
       },
       {
        "start": "2026-12-25T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.02,
-       "apparent_temp_f": 52.0
+       "apparent_temp_f": 51.5
       }
      ]
     },
@@ -1106,25 +1106,25 @@
        "start": "2026-12-25T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.02,
-       "apparent_temp_f": 40.3
+       "apparent_temp_f": 40.7
       },
       {
        "start": "2026-12-26T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.06,
-       "apparent_temp_f": 44.7
+       "apparent_temp_f": 44.8
       },
       {
        "start": "2026-12-26T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.29,
-       "apparent_temp_f": 57.8
+       "apparent_temp_f": 57.3
       },
       {
        "start": "2026-12-26T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.13,
-       "apparent_temp_f": 52.7
+       "apparent_temp_f": 51.0
       }
      ]
     },
@@ -1145,19 +1145,19 @@
        "start": "2026-12-27T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 43.3
+       "apparent_temp_f": 42.8
       },
       {
        "start": "2026-12-27T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 55.5
+       "apparent_temp_f": 54.7
       },
       {
        "start": "2026-12-27T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 49.3
+       "apparent_temp_f": 48.0
       }
      ]
     },
@@ -1172,25 +1172,25 @@
        "start": "2026-12-27T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 37.7
+       "apparent_temp_f": 36.7
       },
       {
        "start": "2026-12-28T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 38.2
+       "apparent_temp_f": 37.5
       },
       {
        "start": "2026-12-28T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.03,
-       "apparent_temp_f": 56.3
+       "apparent_temp_f": 56.7
       },
       {
        "start": "2026-12-28T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.12,
-       "apparent_temp_f": 51.2
+       "apparent_temp_f": 51.3
       }
      ]
     }
@@ -1203,27 +1203,27 @@
     "x": 93,
     "y": 83
    },
-   "nws_updated": "2026-12-22T18:26:30+00:00",
-   "fetched_at": "2026-12-22T11:16:41-08:00",
+   "nws_updated": "2026-12-22T22:26:22+00:00",
+   "fetched_at": "2026-12-22T15:51:26-08:00",
    "days": [
     {
      "date": "2026-12-22",
      "rain_in": 0.0,
      "complete": false,
-     "hours_covered": 20.0,
+     "hours_covered": 16.0,
      "chance_max_pct": 0,
      "periods": [
       {
-       "start": "2026-12-22T04:00-08:00",
-       "hours": 6.0,
+       "start": "2026-12-22T08:00-08:00",
+       "hours": 2.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 37.7
+       "apparent_temp_f": 40.0
       },
       {
        "start": "2026-12-22T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 52.2
+       "apparent_temp_f": 52.7
       },
       {
        "start": "2026-12-22T16:00-08:00",
@@ -1268,7 +1268,7 @@
     },
     {
      "date": "2026-12-24",
-     "rain_in": 0.11,
+     "rain_in": 0.19,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 96,
@@ -1294,14 +1294,14 @@
       {
        "start": "2026-12-24T16:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.11,
+       "rain_in": 0.19,
        "apparent_temp_f": 53.8
       }
      ]
     },
     {
      "date": "2026-12-25",
-     "rain_in": 0.6,
+     "rain_in": 0.64,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 96,
@@ -1309,26 +1309,26 @@
       {
        "start": "2026-12-24T22:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.34,
-       "apparent_temp_f": 47.0
+       "rain_in": 0.38,
+       "apparent_temp_f": 46.2
       },
       {
        "start": "2026-12-25T04:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.21,
+       "rain_in": 0.19,
        "apparent_temp_f": 47.3
       },
       {
        "start": "2026-12-25T10:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.03,
-       "apparent_temp_f": 58.5
+       "rain_in": 0.05,
+       "apparent_temp_f": 58.3
       },
       {
        "start": "2026-12-25T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.02,
-       "apparent_temp_f": 51.8
+       "apparent_temp_f": 52.0
       }
      ]
     },
@@ -1343,25 +1343,25 @@
        "start": "2026-12-25T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.03,
-       "apparent_temp_f": 43.0
+       "apparent_temp_f": 43.2
       },
       {
        "start": "2026-12-26T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.08,
-       "apparent_temp_f": 46.3
+       "apparent_temp_f": 46.2
       },
       {
        "start": "2026-12-26T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.3,
-       "apparent_temp_f": 58.8
+       "apparent_temp_f": 58.3
       },
       {
        "start": "2026-12-26T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.14,
-       "apparent_temp_f": 52.0
+       "apparent_temp_f": 51.5
       }
      ]
     },
@@ -1376,13 +1376,13 @@
        "start": "2026-12-26T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.02,
-       "apparent_temp_f": 44.8
+       "apparent_temp_f": 45.0
       },
       {
        "start": "2026-12-27T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 44.0
+       "apparent_temp_f": 43.8
       },
       {
        "start": "2026-12-27T10:00-08:00",
@@ -1394,7 +1394,7 @@
        "start": "2026-12-27T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 50.0
+       "apparent_temp_f": 49.5
       }
      ]
     },
@@ -1409,25 +1409,25 @@
        "start": "2026-12-27T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 41.0
+       "apparent_temp_f": 40.2
       },
       {
        "start": "2026-12-28T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 41.5
+       "apparent_temp_f": 40.5
       },
       {
        "start": "2026-12-28T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.05,
-       "apparent_temp_f": 58.2
+       "apparent_temp_f": 58.5
       },
       {
        "start": "2026-12-28T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.15,
-       "apparent_temp_f": 51.5
+       "apparent_temp_f": 51.8
       }
      ]
     }
@@ -1440,27 +1440,27 @@
     "x": 89,
     "y": 85
    },
-   "nws_updated": "2026-12-22T18:26:30+00:00",
-   "fetched_at": "2026-12-22T11:16:41-08:00",
+   "nws_updated": "2026-12-22T22:26:22+00:00",
+   "fetched_at": "2026-12-22T15:51:26-08:00",
    "days": [
     {
      "date": "2026-12-22",
      "rain_in": 0.0,
      "complete": false,
-     "hours_covered": 20.0,
+     "hours_covered": 16.0,
      "chance_max_pct": 0,
      "periods": [
       {
-       "start": "2026-12-22T04:00-08:00",
-       "hours": 6.0,
+       "start": "2026-12-22T08:00-08:00",
+       "hours": 2.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 38.0
+       "apparent_temp_f": 39.5
       },
       {
        "start": "2026-12-22T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 46.2
+       "apparent_temp_f": 46.7
       },
       {
        "start": "2026-12-22T16:00-08:00",
@@ -1505,7 +1505,7 @@
     },
     {
      "date": "2026-12-24",
-     "rain_in": 0.15,
+     "rain_in": 0.24,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 97,
@@ -1525,20 +1525,20 @@
       {
        "start": "2026-12-24T10:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.01,
-       "apparent_temp_f": 52.3
+       "rain_in": 0.02,
+       "apparent_temp_f": 52.2
       },
       {
        "start": "2026-12-24T16:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.14,
+       "rain_in": 0.22,
        "apparent_temp_f": 45.7
       }
      ]
     },
     {
      "date": "2026-12-25",
-     "rain_in": 0.73,
+     "rain_in": 0.71,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 97,
@@ -1546,19 +1546,19 @@
       {
        "start": "2026-12-24T22:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.45,
+       "rain_in": 0.44,
        "apparent_temp_f": 48.2
       },
       {
        "start": "2026-12-25T04:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.23,
-       "apparent_temp_f": 48.8
+       "rain_in": 0.2,
+       "apparent_temp_f": 48.7
       },
       {
        "start": "2026-12-25T10:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.03,
+       "rain_in": 0.05,
        "apparent_temp_f": 54.3
       },
       {
@@ -1580,25 +1580,25 @@
        "start": "2026-12-25T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.03,
-       "apparent_temp_f": 43.0
+       "apparent_temp_f": 43.7
       },
       {
        "start": "2026-12-26T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.1,
-       "apparent_temp_f": 48.0
+       "apparent_temp_f": 47.7
       },
       {
        "start": "2026-12-26T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.34,
-       "apparent_temp_f": 54.8
+       "apparent_temp_f": 54.0
       },
       {
        "start": "2026-12-26T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.15,
-       "apparent_temp_f": 45.0
+       "apparent_temp_f": 44.7
       }
      ]
     },
@@ -1613,25 +1613,25 @@
        "start": "2026-12-26T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.02,
-       "apparent_temp_f": 45.0
+       "apparent_temp_f": 45.7
       },
       {
        "start": "2026-12-27T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 44.8
+       "apparent_temp_f": 44.7
       },
       {
        "start": "2026-12-27T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 52.2
+       "apparent_temp_f": 51.8
       },
       {
        "start": "2026-12-27T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 45.7
+       "apparent_temp_f": 45.0
       }
      ]
     },
@@ -1646,25 +1646,25 @@
        "start": "2026-12-27T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 40.5
+       "apparent_temp_f": 40.0
       },
       {
        "start": "2026-12-28T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.01,
-       "apparent_temp_f": 41.8
+       "apparent_temp_f": 41.7
       },
       {
        "start": "2026-12-28T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.07,
-       "apparent_temp_f": 54.0
+       "apparent_temp_f": 53.8
       },
       {
        "start": "2026-12-28T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.2,
-       "apparent_temp_f": 45.8
+       "apparent_temp_f": 46.8
       }
      ]
     }
@@ -1677,27 +1677,27 @@
     "x": 90,
     "y": 85
    },
-   "nws_updated": "2026-12-22T18:26:30+00:00",
-   "fetched_at": "2026-12-22T11:16:41-08:00",
+   "nws_updated": "2026-12-22T22:26:22+00:00",
+   "fetched_at": "2026-12-22T15:51:26-08:00",
    "days": [
     {
      "date": "2026-12-22",
      "rain_in": 0.0,
      "complete": false,
-     "hours_covered": 20.0,
+     "hours_covered": 16.0,
      "chance_max_pct": 0,
      "periods": [
       {
-       "start": "2026-12-22T04:00-08:00",
-       "hours": 6.0,
+       "start": "2026-12-22T08:00-08:00",
+       "hours": 2.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 38.5
+       "apparent_temp_f": 40.0
       },
       {
        "start": "2026-12-22T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 50.7
+       "apparent_temp_f": 51.2
       },
       {
        "start": "2026-12-22T16:00-08:00",
@@ -1742,7 +1742,7 @@
     },
     {
      "date": "2026-12-24",
-     "rain_in": 0.14,
+     "rain_in": 0.22,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 97,
@@ -1757,25 +1757,25 @@
        "start": "2026-12-24T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 42.5
+       "apparent_temp_f": 42.3
       },
       {
        "start": "2026-12-24T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.01,
-       "apparent_temp_f": 55.5
+       "apparent_temp_f": 55.3
       },
       {
        "start": "2026-12-24T16:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.13,
+       "rain_in": 0.21,
        "apparent_temp_f": 48.5
       }
      ]
     },
     {
      "date": "2026-12-25",
-     "rain_in": 0.67,
+     "rain_in": 0.69,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 97,
@@ -1783,20 +1783,20 @@
       {
        "start": "2026-12-24T22:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.41,
-       "apparent_temp_f": 45.5
+       "rain_in": 0.42,
+       "apparent_temp_f": 45.7
       },
       {
        "start": "2026-12-25T04:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.21,
+       "rain_in": 0.2,
        "apparent_temp_f": 48.3
       },
       {
        "start": "2026-12-25T10:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.03,
-       "apparent_temp_f": 57.3
+       "rain_in": 0.05,
+       "apparent_temp_f": 57.0
       },
       {
        "start": "2026-12-25T16:00-08:00",
@@ -1817,25 +1817,25 @@
        "start": "2026-12-25T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.03,
-       "apparent_temp_f": 42.8
+       "apparent_temp_f": 43.5
       },
       {
        "start": "2026-12-26T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.09,
-       "apparent_temp_f": 47.2
+       "apparent_temp_f": 47.5
       },
       {
        "start": "2026-12-26T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.33,
-       "apparent_temp_f": 57.7
+       "apparent_temp_f": 56.8
       },
       {
        "start": "2026-12-26T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.14,
-       "apparent_temp_f": 47.5
+       "apparent_temp_f": 47.0
       }
      ]
     },
@@ -1856,19 +1856,19 @@
        "start": "2026-12-27T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 44.7
+       "apparent_temp_f": 44.2
       },
       {
        "start": "2026-12-27T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 55.2
+       "apparent_temp_f": 54.7
       },
       {
        "start": "2026-12-27T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 47.0
+       "apparent_temp_f": 46.3
       }
      ]
     },
@@ -1883,7 +1883,7 @@
        "start": "2026-12-27T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 42.3
+       "apparent_temp_f": 41.3
       },
       {
        "start": "2026-12-28T04:00-08:00",
@@ -1895,13 +1895,13 @@
        "start": "2026-12-28T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.07,
-       "apparent_temp_f": 56.5
+       "apparent_temp_f": 56.8
       },
       {
        "start": "2026-12-28T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.18,
-       "apparent_temp_f": 47.7
+       "apparent_temp_f": 48.2
       }
      ]
     }
@@ -1914,19 +1914,19 @@
     "x": 89,
     "y": 84
    },
-   "nws_updated": "2026-12-22T18:26:30+00:00",
-   "fetched_at": "2026-12-22T11:16:41-08:00",
+   "nws_updated": "2026-12-22T22:26:22+00:00",
+   "fetched_at": "2026-12-22T15:51:26-08:00",
    "days": [
     {
      "date": "2026-12-22",
      "rain_in": 0.0,
      "complete": false,
-     "hours_covered": 20.0,
+     "hours_covered": 16.0,
      "chance_max_pct": 0,
      "periods": [
       {
-       "start": "2026-12-22T04:00-08:00",
-       "hours": 6.0,
+       "start": "2026-12-22T08:00-08:00",
+       "hours": 2.0,
        "rain_in": 0.0,
        "apparent_temp_f": 37.0
       },
@@ -1934,7 +1934,7 @@
        "start": "2026-12-22T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 39.8
+       "apparent_temp_f": 39.7
       },
       {
        "start": "2026-12-22T16:00-08:00",
@@ -1979,7 +1979,7 @@
     },
     {
      "date": "2026-12-24",
-     "rain_in": 0.17,
+     "rain_in": 0.26,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 97,
@@ -1999,20 +1999,20 @@
       {
        "start": "2026-12-24T10:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.01,
+       "rain_in": 0.02,
        "apparent_temp_f": 48.8
       },
       {
        "start": "2026-12-24T16:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.16,
+       "rain_in": 0.24,
        "apparent_temp_f": 49.0
       }
      ]
     },
     {
      "date": "2026-12-25",
-     "rain_in": 0.8,
+     "rain_in": 0.75,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 97,
@@ -2020,26 +2020,26 @@
       {
        "start": "2026-12-24T22:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.48,
-       "apparent_temp_f": 54.5
+       "rain_in": 0.46,
+       "apparent_temp_f": 54.3
       },
       {
        "start": "2026-12-25T04:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.26,
-       "apparent_temp_f": 52.8
+       "rain_in": 0.21,
+       "apparent_temp_f": 52.7
       },
       {
        "start": "2026-12-25T10:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.04,
-       "apparent_temp_f": 51.2
+       "rain_in": 0.06,
+       "apparent_temp_f": 51.0
       },
       {
        "start": "2026-12-25T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.02,
-       "apparent_temp_f": 49.0
+       "apparent_temp_f": 48.7
       }
      ]
     },
@@ -2054,25 +2054,25 @@
        "start": "2026-12-25T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.03,
-       "apparent_temp_f": 45.5
+       "apparent_temp_f": 47.0
       },
       {
        "start": "2026-12-26T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.1,
-       "apparent_temp_f": 53.3
+       "apparent_temp_f": 53.0
       },
       {
        "start": "2026-12-26T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.35,
-       "apparent_temp_f": 50.5
+       "apparent_temp_f": 45.2
       },
       {
        "start": "2026-12-26T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.15,
-       "apparent_temp_f": 45.7
+       "apparent_temp_f": 44.0
       }
      ]
     },
@@ -2087,25 +2087,25 @@
        "start": "2026-12-26T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.02,
-       "apparent_temp_f": 46.3
+       "apparent_temp_f": 47.0
       },
       {
        "start": "2026-12-27T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 45.0
+       "apparent_temp_f": 44.8
       },
       {
        "start": "2026-12-27T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 48.2
+       "apparent_temp_f": 47.2
       },
       {
        "start": "2026-12-27T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 45.5
+       "apparent_temp_f": 44.7
       }
      ]
     },
@@ -2120,25 +2120,25 @@
        "start": "2026-12-27T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 41.0
+       "apparent_temp_f": 40.5
       },
       {
        "start": "2026-12-28T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.01,
-       "apparent_temp_f": 41.8
+       "apparent_temp_f": 41.3
       },
       {
        "start": "2026-12-28T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.08,
-       "apparent_temp_f": 47.3
+       "apparent_temp_f": 49.0
       },
       {
        "start": "2026-12-28T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.21,
-       "apparent_temp_f": 46.2
+       "apparent_temp_f": 46.8
       }
      ]
     }
@@ -2151,27 +2151,27 @@
     "x": 87,
     "y": 86
    },
-   "nws_updated": "2026-12-22T18:26:30+00:00",
-   "fetched_at": "2026-12-22T11:16:41-08:00",
+   "nws_updated": "2026-12-22T22:26:22+00:00",
+   "fetched_at": "2026-12-22T15:51:26-08:00",
    "days": [
     {
      "date": "2026-12-22",
      "rain_in": 0.0,
      "complete": false,
-     "hours_covered": 20.0,
+     "hours_covered": 16.0,
      "chance_max_pct": 0,
      "periods": [
       {
-       "start": "2026-12-22T04:00-08:00",
-       "hours": 6.0,
+       "start": "2026-12-22T08:00-08:00",
+       "hours": 2.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 36.0
+       "apparent_temp_f": 37.5
       },
       {
        "start": "2026-12-22T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 42.0
+       "apparent_temp_f": 41.8
       },
       {
        "start": "2026-12-22T16:00-08:00",
@@ -2216,7 +2216,7 @@
     },
     {
      "date": "2026-12-24",
-     "rain_in": 0.17,
+     "rain_in": 0.24,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 98,
@@ -2236,20 +2236,20 @@
       {
        "start": "2026-12-24T10:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.01,
-       "apparent_temp_f": 48.7
+       "rain_in": 0.02,
+       "apparent_temp_f": 48.0
       },
       {
        "start": "2026-12-24T16:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.16,
-       "apparent_temp_f": 47.0
+       "rain_in": 0.22,
+       "apparent_temp_f": 46.8
       }
      ]
     },
     {
      "date": "2026-12-25",
-     "rain_in": 0.79,
+     "rain_in": 0.75,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 98,
@@ -2257,26 +2257,26 @@
       {
        "start": "2026-12-24T22:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.5,
+       "rain_in": 0.48,
        "apparent_temp_f": 52.5
       },
       {
        "start": "2026-12-25T04:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.24,
+       "rain_in": 0.21,
        "apparent_temp_f": 50.2
       },
       {
        "start": "2026-12-25T10:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.03,
-       "apparent_temp_f": 51.7
+       "rain_in": 0.04,
+       "apparent_temp_f": 51.3
       },
       {
        "start": "2026-12-25T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.02,
-       "apparent_temp_f": 48.7
+       "apparent_temp_f": 48.2
       }
      ]
     },
@@ -2291,25 +2291,25 @@
        "start": "2026-12-25T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.03,
-       "apparent_temp_f": 44.2
+       "apparent_temp_f": 44.7
       },
       {
        "start": "2026-12-26T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.11,
-       "apparent_temp_f": 49.8
+       "apparent_temp_f": 50.7
       },
       {
        "start": "2026-12-26T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.35,
-       "apparent_temp_f": 52.2
+       "apparent_temp_f": 49.5
       },
       {
        "start": "2026-12-26T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.14,
-       "apparent_temp_f": 44.5
+       "apparent_temp_f": 44.0
       }
      ]
     },
@@ -2324,25 +2324,25 @@
        "start": "2026-12-26T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.01,
-       "apparent_temp_f": 45.7
+       "apparent_temp_f": 46.2
       },
       {
        "start": "2026-12-27T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 44.7
+       "apparent_temp_f": 44.0
       },
       {
        "start": "2026-12-27T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 48.8
+       "apparent_temp_f": 48.2
       },
       {
        "start": "2026-12-27T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 45.0
+       "apparent_temp_f": 44.2
       }
      ]
     },
@@ -2357,25 +2357,25 @@
        "start": "2026-12-27T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 40.0
+       "apparent_temp_f": 39.2
       },
       {
        "start": "2026-12-28T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.02,
-       "apparent_temp_f": 40.8
+       "apparent_temp_f": 40.3
       },
       {
        "start": "2026-12-28T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.07,
-       "apparent_temp_f": 50.2
+       "apparent_temp_f": 51.2
       },
       {
        "start": "2026-12-28T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.21,
-       "apparent_temp_f": 45.8
+       "apparent_temp_f": 46.5
       }
      ]
     }
@@ -2388,27 +2388,27 @@
     "x": 88,
     "y": 88
    },
-   "nws_updated": "2026-12-22T18:26:30+00:00",
-   "fetched_at": "2026-12-22T11:16:41-08:00",
+   "nws_updated": "2026-12-22T22:26:22+00:00",
+   "fetched_at": "2026-12-22T15:51:26-08:00",
    "days": [
     {
      "date": "2026-12-22",
      "rain_in": 0.0,
      "complete": false,
-     "hours_covered": 20.0,
+     "hours_covered": 16.0,
      "chance_max_pct": 0,
      "periods": [
       {
-       "start": "2026-12-22T04:00-08:00",
-       "hours": 6.0,
+       "start": "2026-12-22T08:00-08:00",
+       "hours": 2.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 38.8
+       "apparent_temp_f": 40.5
       },
       {
        "start": "2026-12-22T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 52.3
+       "apparent_temp_f": 52.5
       },
       {
        "start": "2026-12-22T16:00-08:00",
@@ -2453,7 +2453,7 @@
     },
     {
      "date": "2026-12-24",
-     "rain_in": 0.15,
+     "rain_in": 0.22,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 97,
@@ -2473,20 +2473,20 @@
       {
        "start": "2026-12-24T10:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.01,
-       "apparent_temp_f": 56.8
+       "rain_in": 0.02,
+       "apparent_temp_f": 56.7
       },
       {
        "start": "2026-12-24T16:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.14,
+       "rain_in": 0.2,
        "apparent_temp_f": 53.7
       }
      ]
     },
     {
      "date": "2026-12-25",
-     "rain_in": 0.68,
+     "rain_in": 0.69,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 97,
@@ -2506,14 +2506,14 @@
       {
        "start": "2026-12-25T10:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.02,
-       "apparent_temp_f": 58.3
+       "rain_in": 0.03,
+       "apparent_temp_f": 58.0
       },
       {
        "start": "2026-12-25T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.02,
-       "apparent_temp_f": 52.3
+       "apparent_temp_f": 52.2
       }
      ]
     },
@@ -2528,25 +2528,25 @@
        "start": "2026-12-25T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.03,
-       "apparent_temp_f": 43.8
+       "apparent_temp_f": 44.3
       },
       {
        "start": "2026-12-26T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.1,
-       "apparent_temp_f": 47.3
+       "apparent_temp_f": 47.7
       },
       {
        "start": "2026-12-26T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.33,
-       "apparent_temp_f": 58.3
+       "apparent_temp_f": 58.2
       },
       {
        "start": "2026-12-26T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.13,
-       "apparent_temp_f": 51.7
+       "apparent_temp_f": 50.8
       }
      ]
     },
@@ -2561,25 +2561,25 @@
        "start": "2026-12-26T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.01,
-       "apparent_temp_f": 45.3
+       "apparent_temp_f": 45.7
       },
       {
        "start": "2026-12-27T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 44.7
+       "apparent_temp_f": 44.3
       },
       {
        "start": "2026-12-27T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 55.5
+       "apparent_temp_f": 55.2
       },
       {
        "start": "2026-12-27T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 49.3
+       "apparent_temp_f": 48.3
       }
      ]
     },
@@ -2594,25 +2594,25 @@
        "start": "2026-12-27T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 42.2
+       "apparent_temp_f": 41.5
       },
       {
        "start": "2026-12-28T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.01,
-       "apparent_temp_f": 42.7
+       "apparent_temp_f": 42.2
       },
       {
        "start": "2026-12-28T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.06,
-       "apparent_temp_f": 57.5
+       "apparent_temp_f": 57.7
       },
       {
        "start": "2026-12-28T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.18,
-       "apparent_temp_f": 50.5
+       "apparent_temp_f": 50.8
       }
      ]
     }
@@ -2625,27 +2625,27 @@
     "x": 86,
     "y": 89
    },
-   "nws_updated": "2026-12-22T18:26:30+00:00",
-   "fetched_at": "2026-12-22T11:16:41-08:00",
+   "nws_updated": "2026-12-22T22:26:22+00:00",
+   "fetched_at": "2026-12-22T15:51:26-08:00",
    "days": [
     {
      "date": "2026-12-22",
      "rain_in": 0.0,
      "complete": false,
-     "hours_covered": 20.0,
+     "hours_covered": 16.0,
      "chance_max_pct": 0,
      "periods": [
       {
-       "start": "2026-12-22T04:00-08:00",
-       "hours": 6.0,
+       "start": "2026-12-22T08:00-08:00",
+       "hours": 2.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 36.8
+       "apparent_temp_f": 38.5
       },
       {
        "start": "2026-12-22T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 44.3
+       "apparent_temp_f": 44.5
       },
       {
        "start": "2026-12-22T16:00-08:00",
@@ -2690,7 +2690,7 @@
     },
     {
      "date": "2026-12-24",
-     "rain_in": 0.18,
+     "rain_in": 0.24,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 98,
@@ -2710,20 +2710,20 @@
       {
        "start": "2026-12-24T10:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.01,
+       "rain_in": 0.02,
        "apparent_temp_f": 50.2
       },
       {
        "start": "2026-12-24T16:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.17,
+       "rain_in": 0.22,
        "apparent_temp_f": 42.5
       }
      ]
     },
     {
      "date": "2026-12-25",
-     "rain_in": 0.75,
+     "rain_in": 0.76,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 98,
@@ -2731,7 +2731,7 @@
       {
        "start": "2026-12-24T22:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.5,
+       "rain_in": 0.51,
        "apparent_temp_f": 43.8
       },
       {
@@ -2750,7 +2750,7 @@
        "start": "2026-12-25T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.02,
-       "apparent_temp_f": 46.7
+       "apparent_temp_f": 46.2
       }
      ]
     },
@@ -2765,25 +2765,25 @@
        "start": "2026-12-25T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.03,
-       "apparent_temp_f": 41.5
+       "apparent_temp_f": 41.7
       },
       {
        "start": "2026-12-26T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.11,
-       "apparent_temp_f": 46.0
+       "apparent_temp_f": 46.7
       },
       {
        "start": "2026-12-26T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.34,
-       "apparent_temp_f": 53.3
+       "apparent_temp_f": 52.8
       },
       {
        "start": "2026-12-26T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.13,
-       "apparent_temp_f": 43.2
+       "apparent_temp_f": 41.7
       }
      ]
     },
@@ -2804,19 +2804,19 @@
        "start": "2026-12-27T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 43.7
+       "apparent_temp_f": 43.0
       },
       {
        "start": "2026-12-27T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 49.7
+       "apparent_temp_f": 49.3
       },
       {
        "start": "2026-12-27T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 43.0
+       "apparent_temp_f": 42.0
       }
      ]
     },
@@ -2831,25 +2831,25 @@
        "start": "2026-12-27T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 36.3
+       "apparent_temp_f": 36.2
       },
       {
        "start": "2026-12-28T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.02,
-       "apparent_temp_f": 39.3
+       "apparent_temp_f": 38.7
       },
       {
        "start": "2026-12-28T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.07,
-       "apparent_temp_f": 51.8
+       "apparent_temp_f": 52.2
       },
       {
        "start": "2026-12-28T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.19,
-       "apparent_temp_f": 43.0
+       "apparent_temp_f": 44.0
       }
      ]
     }
@@ -2862,21 +2862,21 @@
     "x": 98,
     "y": 76
    },
-   "nws_updated": "2026-12-22T18:26:30+00:00",
-   "fetched_at": "2026-12-22T11:16:41-08:00",
+   "nws_updated": "2026-12-22T22:26:22+00:00",
+   "fetched_at": "2026-12-22T15:51:26-08:00",
    "days": [
     {
      "date": "2026-12-22",
      "rain_in": 0.0,
      "complete": false,
-     "hours_covered": 20.0,
+     "hours_covered": 16.0,
      "chance_max_pct": 0,
      "periods": [
       {
-       "start": "2026-12-22T04:00-08:00",
-       "hours": 6.0,
+       "start": "2026-12-22T08:00-08:00",
+       "hours": 2.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 39.5
+       "apparent_temp_f": 40.0
       },
       {
        "start": "2026-12-22T10:00-08:00",
@@ -2927,7 +2927,7 @@
     },
     {
      "date": "2026-12-24",
-     "rain_in": 0.11,
+     "rain_in": 0.19,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 95,
@@ -2953,14 +2953,14 @@
       {
        "start": "2026-12-24T16:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.1,
+       "rain_in": 0.18,
        "apparent_temp_f": 52.0
       }
      ]
     },
     {
      "date": "2026-12-25",
-     "rain_in": 0.75,
+     "rain_in": 0.78,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 95,
@@ -2968,19 +2968,19 @@
       {
        "start": "2026-12-24T22:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.38,
+       "rain_in": 0.43,
        "apparent_temp_f": 51.5
       },
       {
        "start": "2026-12-25T04:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.31,
+       "rain_in": 0.27,
        "apparent_temp_f": 51.2
       },
       {
        "start": "2026-12-25T10:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.04,
+       "rain_in": 0.06,
        "apparent_temp_f": 54.0
       },
       {
@@ -3002,25 +3002,25 @@
        "start": "2026-12-25T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.04,
-       "apparent_temp_f": 44.2
+       "apparent_temp_f": 45.2
       },
       {
        "start": "2026-12-26T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.1,
-       "apparent_temp_f": 48.7
+       "apparent_temp_f": 51.5
       },
       {
        "start": "2026-12-26T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.3,
-       "apparent_temp_f": 54.2
+       "apparent_temp_f": 53.7
       },
       {
        "start": "2026-12-26T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.16,
-       "apparent_temp_f": 51.5
+       "apparent_temp_f": 51.3
       }
      ]
     },
@@ -3035,19 +3035,19 @@
        "start": "2026-12-26T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.03,
-       "apparent_temp_f": 46.7
+       "apparent_temp_f": 47.7
       },
       {
        "start": "2026-12-27T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 47.0
+       "apparent_temp_f": 46.8
       },
       {
        "start": "2026-12-27T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 53.0
+       "apparent_temp_f": 52.5
       },
       {
        "start": "2026-12-27T16:00-08:00",
@@ -3068,7 +3068,7 @@
        "start": "2026-12-27T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 41.2
+       "apparent_temp_f": 41.0
       },
       {
        "start": "2026-12-28T04:00-08:00",
@@ -3080,13 +3080,13 @@
        "start": "2026-12-28T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.05,
-       "apparent_temp_f": 54.8
+       "apparent_temp_f": 55.2
       },
       {
        "start": "2026-12-28T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.17,
-       "apparent_temp_f": 51.3
+       "apparent_temp_f": 52.7
       }
      ]
     }
@@ -3099,27 +3099,27 @@
     "x": 99,
     "y": 74
    },
-   "nws_updated": "2026-12-22T18:26:30+00:00",
-   "fetched_at": "2026-12-22T11:16:41-08:00",
+   "nws_updated": "2026-12-22T22:26:22+00:00",
+   "fetched_at": "2026-12-22T15:51:26-08:00",
    "days": [
     {
      "date": "2026-12-22",
      "rain_in": 0.0,
      "complete": false,
-     "hours_covered": 20.0,
-     "chance_max_pct": 1,
+     "hours_covered": 16.0,
+     "chance_max_pct": 0,
      "periods": [
       {
-       "start": "2026-12-22T04:00-08:00",
-       "hours": 6.0,
+       "start": "2026-12-22T08:00-08:00",
+       "hours": 2.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 39.2
+       "apparent_temp_f": 39.5
       },
       {
        "start": "2026-12-22T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 43.8
+       "apparent_temp_f": 44.2
       },
       {
        "start": "2026-12-22T16:00-08:00",
@@ -3164,7 +3164,7 @@
     },
     {
      "date": "2026-12-24",
-     "rain_in": 0.13,
+     "rain_in": 0.2,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 94,
@@ -3190,14 +3190,14 @@
       {
        "start": "2026-12-24T16:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.12,
-       "apparent_temp_f": 50.7
+       "rain_in": 0.19,
+       "apparent_temp_f": 50.5
       }
      ]
     },
     {
      "date": "2026-12-25",
-     "rain_in": 0.94,
+     "rain_in": 0.89,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 94,
@@ -3211,14 +3211,14 @@
       {
        "start": "2026-12-25T04:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.39,
+       "rain_in": 0.34,
        "apparent_temp_f": 52.0
       },
       {
        "start": "2026-12-25T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.06,
-       "apparent_temp_f": 53.0
+       "apparent_temp_f": 52.8
       },
       {
        "start": "2026-12-25T16:00-08:00",
@@ -3239,25 +3239,25 @@
        "start": "2026-12-25T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.04,
-       "apparent_temp_f": 44.3
+       "apparent_temp_f": 46.3
       },
       {
        "start": "2026-12-26T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.11,
-       "apparent_temp_f": 52.5
+       "apparent_temp_f": 53.0
       },
       {
        "start": "2026-12-26T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.3,
-       "apparent_temp_f": 54.0
+       "apparent_temp_f": 53.5
       },
       {
        "start": "2026-12-26T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.16,
-       "apparent_temp_f": 51.7
+       "apparent_temp_f": 52.0
       }
      ]
     },
@@ -3272,19 +3272,19 @@
        "start": "2026-12-26T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.02,
-       "apparent_temp_f": 46.7
+       "apparent_temp_f": 47.5
       },
       {
        "start": "2026-12-27T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 46.0
+       "apparent_temp_f": 45.7
       },
       {
        "start": "2026-12-27T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 52.5
+       "apparent_temp_f": 52.0
       },
       {
        "start": "2026-12-27T16:00-08:00",
@@ -3305,13 +3305,13 @@
        "start": "2026-12-27T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 40.0
+       "apparent_temp_f": 39.8
       },
       {
        "start": "2026-12-28T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 42.2
+       "apparent_temp_f": 42.0
       },
       {
        "start": "2026-12-28T10:00-08:00",
@@ -3323,7 +3323,7 @@
        "start": "2026-12-28T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.18,
-       "apparent_temp_f": 52.2
+       "apparent_temp_f": 52.7
       }
      ]
     }
@@ -3336,27 +3336,27 @@
     "x": 102,
     "y": 74
    },
-   "nws_updated": "2026-12-22T18:26:30+00:00",
-   "fetched_at": "2026-12-22T11:16:41-08:00",
+   "nws_updated": "2026-12-22T22:26:22+00:00",
+   "fetched_at": "2026-12-22T15:51:26-08:00",
    "days": [
     {
      "date": "2026-12-22",
      "rain_in": 0.0,
      "complete": false,
-     "hours_covered": 20.0,
-     "chance_max_pct": 1,
+     "hours_covered": 16.0,
+     "chance_max_pct": 0,
      "periods": [
       {
-       "start": "2026-12-22T04:00-08:00",
-       "hours": 6.0,
+       "start": "2026-12-22T08:00-08:00",
+       "hours": 2.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 33.3
+       "apparent_temp_f": 35.5
       },
       {
        "start": "2026-12-22T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 44.8
+       "apparent_temp_f": 45.0
       },
       {
        "start": "2026-12-22T16:00-08:00",
@@ -3395,13 +3395,13 @@
        "start": "2026-12-23T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 46.5
+       "apparent_temp_f": 46.7
       }
      ]
     },
     {
      "date": "2026-12-24",
-     "rain_in": 0.09,
+     "rain_in": 0.15,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 93,
@@ -3427,14 +3427,14 @@
       {
        "start": "2026-12-24T16:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.09,
-       "apparent_temp_f": 51.7
+       "rain_in": 0.15,
+       "apparent_temp_f": 50.8
       }
      ]
     },
     {
      "date": "2026-12-25",
-     "rain_in": 0.77,
+     "rain_in": 0.68,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 93,
@@ -3448,14 +3448,14 @@
       {
        "start": "2026-12-25T04:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.35,
+       "rain_in": 0.26,
        "apparent_temp_f": 43.2
       },
       {
        "start": "2026-12-25T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.05,
-       "apparent_temp_f": 54.8
+       "apparent_temp_f": 54.7
       },
       {
        "start": "2026-12-25T16:00-08:00",
@@ -3476,25 +3476,25 @@
        "start": "2026-12-25T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.04,
-       "apparent_temp_f": 39.3
+       "apparent_temp_f": 40.3
       },
       {
        "start": "2026-12-26T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.1,
-       "apparent_temp_f": 41.7
+       "apparent_temp_f": 42.2
       },
       {
        "start": "2026-12-26T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.23,
-       "apparent_temp_f": 55.0
+       "apparent_temp_f": 54.5
       },
       {
        "start": "2026-12-26T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.14,
-       "apparent_temp_f": 51.5
+       "apparent_temp_f": 51.0
       }
      ]
     },
@@ -3509,7 +3509,7 @@
        "start": "2026-12-26T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.02,
-       "apparent_temp_f": 42.2
+       "apparent_temp_f": 42.5
       },
       {
        "start": "2026-12-27T04:00-08:00",
@@ -3521,13 +3521,13 @@
        "start": "2026-12-27T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 53.8
+       "apparent_temp_f": 53.7
       },
       {
        "start": "2026-12-27T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 48.0
+       "apparent_temp_f": 47.7
       }
      ]
     },
@@ -3542,25 +3542,25 @@
        "start": "2026-12-27T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 36.0
+       "apparent_temp_f": 35.3
       },
       {
        "start": "2026-12-28T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 36.8
+       "apparent_temp_f": 36.7
       },
       {
        "start": "2026-12-28T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.03,
-       "apparent_temp_f": 55.5
+       "apparent_temp_f": 56.2
       },
       {
        "start": "2026-12-28T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.14,
-       "apparent_temp_f": 51.3
+       "apparent_temp_f": 52.5
       }
      ]
     }
@@ -3573,27 +3573,27 @@
     "x": 103,
     "y": 74
    },
-   "nws_updated": "2026-12-22T18:26:30+00:00",
-   "fetched_at": "2026-12-22T11:16:41-08:00",
+   "nws_updated": "2026-12-22T22:26:22+00:00",
+   "fetched_at": "2026-12-22T15:51:26-08:00",
    "days": [
     {
      "date": "2026-12-22",
      "rain_in": 0.0,
      "complete": false,
-     "hours_covered": 20.0,
-     "chance_max_pct": 1,
+     "hours_covered": 16.0,
+     "chance_max_pct": 0,
      "periods": [
       {
-       "start": "2026-12-22T04:00-08:00",
-       "hours": 6.0,
+       "start": "2026-12-22T08:00-08:00",
+       "hours": 2.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 31.7
+       "apparent_temp_f": 34.0
       },
       {
        "start": "2026-12-22T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 48.2
+       "apparent_temp_f": 48.3
       },
       {
        "start": "2026-12-22T16:00-08:00",
@@ -3632,13 +3632,13 @@
        "start": "2026-12-23T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 48.0
+       "apparent_temp_f": 47.7
       }
      ]
     },
     {
      "date": "2026-12-24",
-     "rain_in": 0.08,
+     "rain_in": 0.14,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 92,
@@ -3664,14 +3664,14 @@
       {
        "start": "2026-12-24T16:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.08,
+       "rain_in": 0.14,
        "apparent_temp_f": 52.3
       }
      ]
     },
     {
      "date": "2026-12-25",
-     "rain_in": 0.73,
+     "rain_in": 0.64,
      "complete": true,
      "hours_covered": 24.0,
      "chance_max_pct": 92,
@@ -3679,26 +3679,26 @@
       {
        "start": "2026-12-24T22:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.32,
-       "apparent_temp_f": 42.5
+       "rain_in": 0.33,
+       "apparent_temp_f": 42.3
       },
       {
        "start": "2026-12-25T04:00-08:00",
        "hours": 6.0,
-       "rain_in": 0.34,
-       "apparent_temp_f": 43.3
+       "rain_in": 0.24,
+       "apparent_temp_f": 43.2
       },
       {
        "start": "2026-12-25T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.05,
-       "apparent_temp_f": 55.8
+       "apparent_temp_f": 56.0
       },
       {
        "start": "2026-12-25T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.02,
-       "apparent_temp_f": 51.2
+       "apparent_temp_f": 51.5
       }
      ]
     },
@@ -3713,19 +3713,19 @@
        "start": "2026-12-25T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.03,
-       "apparent_temp_f": 38.7
+       "apparent_temp_f": 39.8
       },
       {
        "start": "2026-12-26T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.09,
-       "apparent_temp_f": 41.3
+       "apparent_temp_f": 42.0
       },
       {
        "start": "2026-12-26T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.22,
-       "apparent_temp_f": 55.8
+       "apparent_temp_f": 55.3
       },
       {
        "start": "2026-12-26T16:00-08:00",
@@ -3746,13 +3746,13 @@
        "start": "2026-12-26T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.02,
-       "apparent_temp_f": 42.2
+       "apparent_temp_f": 43.0
       },
       {
        "start": "2026-12-27T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 41.3
+       "apparent_temp_f": 41.2
       },
       {
        "start": "2026-12-27T10:00-08:00",
@@ -3764,7 +3764,7 @@
        "start": "2026-12-27T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 49.0
+       "apparent_temp_f": 48.8
       }
      ]
     },
@@ -3779,31 +3779,31 @@
        "start": "2026-12-27T22:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 34.8
+       "apparent_temp_f": 34.5
       },
       {
        "start": "2026-12-28T04:00-08:00",
        "hours": 6.0,
        "rain_in": 0.0,
-       "apparent_temp_f": 35.8
+       "apparent_temp_f": 35.5
       },
       {
        "start": "2026-12-28T10:00-08:00",
        "hours": 6.0,
        "rain_in": 0.02,
-       "apparent_temp_f": 56.7
+       "apparent_temp_f": 57.2
       },
       {
        "start": "2026-12-28T16:00-08:00",
        "hours": 6.0,
        "rain_in": 0.13,
-       "apparent_temp_f": 53.3
+       "apparent_temp_f": 53.7
       }
      ]
     }
    ]
   }
  },
- "checked_at": "2026-12-22T11:16:41-08:00",
+ "checked_at": "2026-12-22T15:51:26-08:00",
  "last_error": null
 }
